@@ -14,23 +14,23 @@
   "license": "MIT",
   "devDependencies": {
     "@playwright/test": "1.65.2",
-    "@types/lodash": "^4.17.20",
+    "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.12",
     "@types/ws": "^8.18.2",
-    "typescript": "^5.4.2",
-    "vite": "^4.0.3",
-    "vite-plugin-solid": "^2.5.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-solid": "^2.11.17",
     "ws": "^8.23.4"
   },
   "dependencies": {
-    "@solid-primitives/storage": "^4.3.3",
-    "@solidjs/router": "^0.13.0",
+    "@solid-primitives/storage": "^4.4.3",
+    "@solidjs/router": "^0.13.6",
     "lodash": "^4.17.21",
-    "motion": "^10.15.3",
-    "qrcode-generator": "^1.4.4",
-    "solid-js": "^1.8.0",
+    "motion": "^10.18.0",
+    "qrcode-generator": "^1.5.2",
+    "solid-js": "^1.9.21",
     "solid-motionone": "^1.0.4",
     "websocket-ts": "^1.1.1",
-    "zod": "^3.20.2"
+    "zod": "^3.25.76"
   }
 }
