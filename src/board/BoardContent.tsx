@@ -170,7 +170,7 @@ export const BoardContent: Component<Props> = props => {
 
           <Match when={isPrompt(props.state, 'PolicyPeak')}>
             <ExecutiveAction
-              title="Policy Peak"
+              title="Policy Peek"
               subtitle="The president must now inspect the top three policy cards"
               introSound={policyPeek}
             />
@@ -188,7 +188,7 @@ export const BoardContent: Component<Props> = props => {
           <Match when={isPrompt(props.state, 'SpecialElection')}>
             <ExecutiveAction
               title="Special Election"
-              subtitle="The president must now nomimate their successor"
+              subtitle="The president must now nominate their successor"
               introSound={specialElection}
               player={getChosenPlayer(props.state)}
               onDone={() => props.action({ type: 'EndExecutiveAction' })}

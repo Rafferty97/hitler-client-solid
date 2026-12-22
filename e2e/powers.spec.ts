@@ -46,7 +46,7 @@ test('policy peek shows the president the next three cards', async ({ bots, open
   const player = await openPlayer(game.id, president)
   const other = await openPlayer(game.id, game.names.find(n => n !== president)!)
 
-  await expect(board.title).toHaveText('Policy Peak')
+  await expect(board.title).toHaveText('Policy Peek')
   await other.expectWaiting()
   await expect(player.cards).toHaveCount(0)
   await player.button('Reveal cards').click()
