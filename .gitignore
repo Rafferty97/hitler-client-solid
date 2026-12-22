@@ -1,3 +1,9 @@
 node_modules
 dist
 .env.local
+
+# Playwright
+e2e/.data
+e2e/.dist
+e2e/.results
+e2e/.report

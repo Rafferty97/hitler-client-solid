@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "types": ["node", "vite/client"],
+    "skipLibCheck": true,
+    "allowJs": true
+  },
+  "include": [".", "../playwright.config.ts"],
+  "exclude": [".dist", ".results", ".report"]
+}
